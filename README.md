@@ -33,6 +33,6 @@ The administrative data used in this study are not included in this repository d
 
 ## Software
 
-The analyses were conducted using Rstudio.
+The analyses were conducted using RStudio.
 
  
